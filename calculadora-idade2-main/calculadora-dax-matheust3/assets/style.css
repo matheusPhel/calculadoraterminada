@@ -1,0 +1,44 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    background-image: url("../assets/img/imagem-fundo.jpg");
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+}
+#calculadora{text-align: center;
+    background-color:  #4b5c49;
+color: white;
+flex-direction: column;
+padding: 6vh;
+margin: auto;
+}        
+
+h1{gap: 20px;
+    color: #fff;
+    font-size: 30px;
+    font-weight: bold;
+margin: 40px;}
+
+
+form
+{
+display:flex;
+flex-direction: column;
+gap: 5px;
+
+
+}
+button{background-color: yellow;
+color: #4b5c4b;
+border: none;
+padding: 5px;
+border-radius: 5px;
+}
+p{margin: 10px;}
+
+IMG{margin: 20px;}

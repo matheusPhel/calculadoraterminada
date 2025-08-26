@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+    <section id="calculadora">
+        <H1>calculadora</H1>
+        <form>
+            <label for="">informe seu ano de nascimento</label>
+            <input id="ano" type="number" placeholder="coloque um valor">
+            <button id="botaoCalcular" onclick="botaoCalcular" type="button">Calcular</button>
+        </form>
+
+        <p id="resultado">Por favor insira um ano valido</p>
+
+
+        <img src="./assets/img/logo-projeto.png" alt="">
+    </section>
+    <script>  
+  const botao= document.getElementById("botaoCalcular")
+    botao.addEventListener("click", calcularidade)
+
+    function calcularidade(){
+    
+        const anodigitado= document.getElementById("ano").value
+        const anoatual=2025
+
+       if (!isNaN(anodigitado) && anodigitado.toString().length === 4) {
+            const idade=anoatual-parseInt(anodigitado);
+            document.getElementById("resultado").textContent= "Sua idade é: " + idade + " anos.";
+
+              } else {
+        document.getElementById("resultado").textContent = "Por favor, insira um ano válido.";
+      }
+    }
+        
+    
+
+    
+        
+    </script>
+</body>
+
+</html>
